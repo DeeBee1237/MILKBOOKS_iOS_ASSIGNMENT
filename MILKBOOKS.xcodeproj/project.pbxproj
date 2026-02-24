@@ -29,9 +29,34 @@
 		7CDDCE0A2E8B25E40059EE53 /* MILKBOOKSUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MILKBOOKSUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		7C573C842E8C764A00781419 /* Exceptions for "MILKBOOKS" folder in "MILKBOOKSTests" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				CustomErrorView.swift,
+				ImageModel.swift,
+				SingleImageView.swift,
+			);
+			target = 7CDDCDFF2E8B25E40059EE53 /* MILKBOOKSTests */;
+		};
+		7C573C852E8C764A00781419 /* Exceptions for "MILKBOOKS" folder in "MILKBOOKSUITests" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				CustomErrorView.swift,
+				ImageModel.swift,
+				SingleImageView.swift,
+			);
+			target = 7CDDCE092E8B25E40059EE53 /* MILKBOOKSUITests */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		7CDDCDF52E8B25E20059EE53 /* MILKBOOKS */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				7C573C842E8C764A00781419 /* Exceptions for "MILKBOOKS" folder in "MILKBOOKSTests" target */,
+				7C573C852E8C764A00781419 /* Exceptions for "MILKBOOKS" folder in "MILKBOOKSUITests" target */,
+			);
 			path = MILKBOOKS;
 			sourceTree = "<group>";
 		};
